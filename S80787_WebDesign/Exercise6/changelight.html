@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulb On Off</title>
+</head>
+<body>
+    <h2>What can JavaScript / Index {Java Script} Do?</h2>
+    <p>JavaScript \ index{JavaScript} can change HTML attribute values.</p>
+    <p>In this case, JavaScript \index{JavaScript} changes the value of
+        the 'src'(source) attribute of an image.
+    </p>
+
+    <!-- Button turn on -->
+     <buton onclick='document.getElementById("myImage").src="pic_bulbon.gif"'>
+        Turn on the light
+     </buton>
+
+     <!-- Image Tag -->
+      <img id="myImage" src="pic_bulboff.gif" style="width:100px">
+
+      <!-- Button turn off -->
+       <buton onclick='document.getElementById("myImage").src="pic_buloff.gif"'>
+        Turn off the light
+     </buton>
+</body>
+</html>
