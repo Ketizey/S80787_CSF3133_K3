@@ -1,0 +1,132 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/*Vertical Side Navigation */
+.sidenav {
+  height: 100%;
+  width: 180px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #2e7d32;
+  padding-top: 20px;
+  z-index: 1000;
+}
+
+.sidenav a {
+  display: block;
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.sidenav a:hover {
+  background-color: #1b5e20;
+  padding-left: 25px;
+}
+
+/* Shift main content to the right of the fixed side navigation */
+.main-content {
+  margin-left: 180px;
+  padding: 0 20px 40px 20px;
+}
+
+.banner {
+  position: relative;
+  margin-left: -20px;
+  margin-right: -20px;
+}
+
+.banner img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  padding: 10px 20px;
+  background-color: rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.slide {
+  display: none;
+}
+
+.slide img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.progress-container {
+  background: #e0e0e0;
+  height: 24px;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.progress-bar {
+  background: #4caf50;
+  height: 100%;
+  width: 0;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  line-height: 24px;
+  transition: width 0.3s ease;
+}
+
+#status-msg {
+  font-weight: bold;
+  color: #d32f2f;
+}
+
+button {
+  padding: 8px 14px;
+  margin-top: 5px;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.collapsible {
+  width: 100%;
+  text-align: left;
+  background-color: #e8f5e9;
+  border: 1px solid #c8e6c9;
+  padding: 12px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.collapsible:hover {
+  background-color: #c8e6c9;
+}
+
+.content {
+  display: none;
+  padding: 10px 15px;
+  background: #f1f1f1;
+  border: 1px solid #ddd;
+  border-top: none;
+}

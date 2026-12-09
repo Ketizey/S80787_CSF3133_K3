@@ -1,0 +1,196 @@
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #333;
+}
+
+/* Fixed Side Navigation */
+.sidenav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 160px;
+  height: 100%;
+  background-color: #1e3a5f;
+  padding-top: 20px;
+}
+
+.sidenav a {
+  display: block;
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Hover effect */
+.sidenav a:hover {
+  background-color: #2c5282;
+}
+
+/* Offset main content so nav never covers it */
+.main-content {
+  margin-left: 160px;
+}
+
+/* Banner & Semi-Transparent Overlay */
+.banner {
+  position: relative;
+}
+
+.banner img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(0, 0, 0, 0.55);
+  color: white;
+  padding: 20px 30px;
+  text-align: center;
+  border-radius: 6px;
+}
+
+.section {
+  padding: 30px;
+}
+
+/* Coach Profile Card */
+.card {
+  max-width: 320px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+.profile-img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.title {
+  color: #666;
+  font-weight: bold;
+}
+
+.social-links {
+  margin: 12px 0;
+}
+
+.social-links a {
+  color: #1e3a5f;
+  text-decoration: none;
+}
+
+.contact-btn {
+  background-color: #1e3a5f;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* Progress Bar */
+.progress-container {
+  width: 100%;
+  max-width: 500px;
+  background-color: #e0e0e0;
+  height: 24px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  width: 0%;
+  height: 100%;
+  background-color: #2e7d32;
+  color: white;
+  text-align: center;
+  line-height: 24px;
+  font-weight: bold;
+  transition: width 0.3s;
+}
+
+#progressMsg {
+  font-weight: bold;
+  color: #2e7d32;
+  min-height: 20px;
+}
+
+/* Form Placed on Background Image */
+.form-bg {
+  background-image: url("form-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.signup-form {
+  max-width: 400px;
+  background-color: rgba(255, 255, 255, 0.92);
+  padding: 20px;
+  border-radius: 6px;
+}
+
+.signup-form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.signup-form input,
+.signup-form select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  box-sizing: border-box;
+}
+
+.signup-form button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Media query for screens narrower than 768px */
+@media (max-width: 767px) {
+  .sidenav {
+    width: 110px;
+  }
+
+  .main-content {
+    margin-left: 110px;
+  }
+
+  .form-bg {
+    padding: 12px;
+  }
+
+  .signup-form {
+    width: 100%;
+    padding: 14px;
+    box-sizing: border-box;
+  }
+}
