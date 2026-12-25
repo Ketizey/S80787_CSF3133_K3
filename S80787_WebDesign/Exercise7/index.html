@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 7 — Interactive Homepage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 3. Side Navigation -->
+  <aside class="sidenav" aria-label="Section navigation">
+    <div class="brand">Lab 7</div>
+    <nav>
+      <a href="#hero" class="nav-link active">Home</a>
+      <a href="#slideshow" class="nav-link">Showcase</a>
+      <a href="#profile" class="nav-link">Profile</a>
+      <a href="#skills" class="nav-link">Progress</a>
+      <a href="#faq" class="nav-link">FAQ</a>
+      <a href="#signup" class="nav-link">Sign Up</a>
+    </nav>
+  </aside>
+
+  <div class="main-wrapper">
+    <!-- 1. Transparent Image Text -->
+    <header id="hero" class="hero-banner">
+      <div class="hero-overlay">
+        <p class="eyebrow">Lab Exercise 7</p>
+        <h1>Interactive Front-End Homepage</h1>
+        <p class="tagline">
+          Responsive layout combining HTML5, external CSS, and vanilla JavaScript components.
+        </p>
+        <a href="#signup" class="btn-primary">Join Updates</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- 4. Automatic Slideshow -->
+      <section id="slideshow" class="section">
+        <div class="section-head">
+          <h2>Automatic Slideshow</h2>
+          <p>Transitions automatically every 4 seconds; you can also switch manually.</p>
+        </div>
+        <div class="slideshow">
+          <div class="slide active slide-1">
+            <div class="slide-caption">
+              <h3>Responsive Grids</h3>
+              <p>Adapts cleanly from mobile viewports to wide desktop screens.</p>
+            </div>
+          </div>
+          <div class="slide slide-2">
+            <div class="slide-caption">
+              <h3>Clean Typography</h3>
+              <p>Readable spacing, clear hierarchy, and high-contrast overlays.</p>
+            </div>
+          </div>
+          <div class="slide slide-3">
+            <div class="slide-caption">
+              <h3>DOM Interactivity</h3>
+              <p>Live progress indicators, collapsible FAQs, and form feedback.</p>
+            </div>
+          </div>
+          <button type="button" class="slide-btn prev" id="prevSlide" aria-label="Previous slide">&#10094;</button>
+          <button type="button" class="slide-btn next" id="nextSlide" aria-label="Next slide">&#10095;</button>
+          <div class="dots" id="slideDots" aria-label="Slide indicators"></div>
+        </div>
+      </section>
+
+      <!-- 5. Profile Card -->
+      <section id="profile" class="section">
+        <div class="section-head">
+          <h2>Profile Card</h2>
+        </div>
+        <article class="profile-card">
+          <div class="avatar" aria-hidden="true">AI</div>
+          <div class="profile-info">
+            <h3>Ahmad Isa</h3>
+            <p class="role">Computer Science Student &amp; Web Enthusiast</p>
+            <p class="bio">
+              Focused on minimalist HTML/CSS structure, accessible layouts, and practical JavaScript interactions.
+            </p>
+            <div class="socials">
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="#signup">Email</a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- 6. Progress Bar -->
+      <section id="skills" class="section">
+        <div class="section-head">
+          <h2>Lab Completion &amp; Skill Progress</h2>
+          <p>Click a preset or inspect live completion bars.</p>
+        </div>
+        <div class="progress-list">
+          <div class="progress-item">
+            <div class="progress-meta">
+              <span>HTML &amp; Semantic Structure</span>
+              <span class="pct" data-target="95">95%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" data-width="95"></div>
+            </div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-meta">
+              <span>CSS Layout &amp; Responsiveness</span>
+              <span class="pct" data-target="88">88%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" data-width="88"></div>
+            </div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-meta">
+              <span>JavaScript Interactivity</span>
+              <span class="pct" data-target="82">82%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" data-width="82"></div>
+            </div>
+          </div>
+        </div>
+        <button type="button" class="btn-secondary" id="replayProgress">Replay Progress</button>
+      </section>
+
+      <!-- 7. Collapsible Section -->
+      <section id="faq" class="section">
+        <div class="section-head">
+          <h2>Collapsible FAQ</h2>
+        </div>
+        <div class="accordion">
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              How does the automatic slideshow work?
+            </button>
+            <div class="accordion-panel">
+              <p>A JavaScript interval cycles the active slide class while pausing when you hover over the frame.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              Is the side navigation mobile-friendly?
+            </button>
+            <div class="accordion-panel">
+              <p>On smaller screens, the sidebar converts into a compact horizontal bar at the top with smooth scrolling.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Form on Image -->
+      <section id="signup" class="section">
+        <div class="form-banner">
+          <form class="overlay-form" id="signupForm" novalidate>
+            <h2>Create Account</h2>
+            <p class="form-sub">Sign up for lab notes and project updates.</p>
+
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Your name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" minlength="6" placeholder="At least 6 characters" required>
+
+            <button type="submit" class="btn-primary full-width">Sign Up</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

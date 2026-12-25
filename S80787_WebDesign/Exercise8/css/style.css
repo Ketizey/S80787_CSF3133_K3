@@ -1,0 +1,20 @@
+:root {
+  --bs-primary: #0284c7;
+  --bs-primary-rgb: 2, 132, 199;
+  --bs-link-color: #0284c7;
+}
+
+.ft-nav {
+  background-color: #0f172a;
+}
+
+.ft-hero {
+  background: linear-gradient(135deg, #0f172a 0%, #0369a1 100%);
+}
+
+.btn-primary {
+  --bs-btn-bg: #0284c7;
+  --bs-btn-border-color: #0284c7;
+  --bs-btn-hover-bg: #0369a1;
+  --bs-btn-hover-border-color: #0369a1;
+}
