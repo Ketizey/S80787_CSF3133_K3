@@ -1,0 +1,113 @@
+:root {
+  --tz-purple: #6b21d6;
+  --tz-purple-dark: #4c149e;
+  --tz-amber: #f5b700;
+  --bs-primary: #6b21d6;
+  --bs-body-font-family: "Inter", Arial, sans-serif;
+}
+
+body {
+  font-family: var(--bs-body-font-family);
+  color: #1b1730;
+}
+
+.tz-heading,
+h1,
+h2,
+h3,
+h4,
+h5,
+.navbar-brand {
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Navigation bar and active link highlight */
+.tz-navbar {
+  background-color: var(--tz-purple);
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.navbar-nav .nav-link.active {
+  color: var(--tz-amber);
+  font-weight: 600;
+  border-bottom: 2px solid var(--tz-amber);
+}
+
+/* Header cover background */
+.tz-header {
+  background: linear-gradient(135deg, rgba(27, 23, 48, 0.92), rgba(107, 33, 214, 0.88)),
+    url("../assets/images/hero.jpg") center / cover no-repeat;
+}
+
+.tz-hero-box {
+  background-color: rgba(20, 16, 42, 0.65);
+}
+
+/* Section underline and product cards */
+.tz-underline {
+  display: inline-block;
+  padding-bottom: 0.35rem;
+  border-bottom: 3px solid var(--tz-amber);
+}
+
+.tz-price {
+  color: var(--tz-purple);
+}
+
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.tz-card-img {
+  height: 170px;
+  background-size: cover;
+  background-position: center;
+}
+
+.tz-card-img-1 {
+  background-image: linear-gradient(135deg, #a78bfa, #6b21d6);
+}
+
+.tz-card-img-2 {
+  background-image: linear-gradient(135deg, #f5b700, #9333ea);
+}
+
+.tz-card-img-3 {
+  background-image: linear-gradient(135deg, #818cf8, #272343);
+}
+
+/* Primary buttons */
+.btn-primary {
+  background-color: var(--tz-purple);
+  border-color: var(--tz-purple);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--tz-purple-dark);
+  border-color: var(--tz-purple-dark);
+}
+
+/* Footer styling */
+.tz-footer {
+  background-color: #212529;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+}

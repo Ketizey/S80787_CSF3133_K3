@@ -1,0 +1,139 @@
+:root {
+  --brand: #0e7490;
+  --brand-dark: #0b3c49;
+  --brand-sand: #fdf6e7;
+  --brand-accent: #f2b544;
+  --bs-primary: #0e7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-color: #22333b;
+  --bs-body-font-family: "Plus Jakarta Sans", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--bs-body-color);
+  font-family: var(--bs-body-font-family);
+  overflow-x: hidden;
+}
+
+.pp-heading {
+  font-family: "Playfair Display", Georgia, serif;
+  color: var(--brand-dark);
+}
+
+.pp-underline {
+  position: relative;
+  padding-bottom: 0.45rem;
+}
+
+.pp-underline::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  margin: 0.4rem auto 0;
+  background-color: var(--brand-accent);
+}
+
+/* Navbar & Branded Accent Button */
+.pp-navbar {
+  background-color: var(--brand-dark);
+}
+
+.pp-navbar .nav-link.active {
+  color: var(--brand-accent);
+  font-weight: 600;
+  border-bottom: 2px solid var(--brand-accent);
+}
+
+.pp-btn-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: var(--brand-dark);
+}
+
+.pp-btn-accent:hover,
+.pp-btn-accent:focus {
+  background-color: #dfa02c;
+  border-color: #dfa02c;
+  color: var(--brand-dark);
+}
+
+/* Hero Carousel */
+.pp-slide {
+  min-height: 460px;
+  background-size: cover;
+  background-position: center;
+}
+
+.pp-slide-1 {
+  background-image: linear-gradient(135deg, rgba(11, 60, 73, 0.88), rgba(14, 116, 144, 0.82));
+}
+
+.pp-slide-2 {
+  background-image: linear-gradient(135deg, rgba(11, 60, 73, 0.92), rgba(34, 51, 59, 0.85));
+}
+
+.pp-slide-3 {
+  background-image: linear-gradient(135deg, rgba(14, 116, 144, 0.9), rgba(11, 60, 73, 0.9));
+}
+
+.pp-hero-text {
+  color: #ffffff;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+/* About & Cards */
+.pp-about-frame {
+  background-color: var(--brand-sand);
+}
+
+.pp-sand-section {
+  background-color: var(--brand-sand);
+}
+
+.pp-room-card {
+  border: 1px solid rgba(11, 60, 73, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pp-room-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(11, 60, 73, 0.12);
+}
+
+.pp-featured-card {
+  border-color: var(--brand);
+}
+
+.pp-card-img {
+  height: 185px;
+  background-size: cover;
+  background-position: center;
+}
+
+.pp-card-img-1 {
+  background-image: linear-gradient(180deg, #9ad0df, #0e7490);
+}
+
+.pp-card-img-2 {
+  background-image: linear-gradient(135deg, #f2b544, #0e7490);
+}
+
+.pp-card-img-3 {
+  background-image: linear-gradient(180deg, #b8d8e3, #0b3c49);
+}
+
+.pp-badge-accent {
+  background-color: var(--brand-accent);
+  color: var(--brand-dark);
+}
+
+/* Footer */
+.pp-footer {
+  background-color: var(--brand-dark);
+  color: #ffffff;
+}
